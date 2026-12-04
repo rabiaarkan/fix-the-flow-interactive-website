@@ -246,6 +246,14 @@ section {
 }
 }
 
+/* zoekbalk en filterknop */
+
+.zoekbalk-en-filter {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
 /* grid */
 
 .planten-grid {
