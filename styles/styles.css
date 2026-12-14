@@ -246,11 +246,11 @@ section {
 }
 }
 
-/* zoekbalk en filterknop */
+/* filterknop */
 
-.zoekbalk-en-filter {
+.filter {
     display: flex;
-    gap: 10px;
+    justify-content: flex-end;
     margin-bottom: 20px;
 }
 
