@@ -1,4 +1,8 @@
-@layer eigen-styling {
+:root {
+    color-scheme: light dark;
+    --achtergrond-kleur: light-dark(#F1EBE0, #212621);
+    --tekst-kleur: light-dark(#212621, #F1EBE0);
+}
 @font-face {
     font-family: "Cherry Swash";
     src: url("../assets/CherrySwash-Regular.ttf");
@@ -19,7 +23,7 @@ body {
 header {
     position: sticky;
     top: 0;
-    background-color: var(--achtergrond-kleur);;
+    background-color: var(--achtergrond-kleur);
     padding: 20px;
     z-index: 100;
 }
@@ -226,23 +230,27 @@ section {
     justify-content: center;
     position: sticky;
     top: 0;
-     background-color: var(--achtergrond-kleur);
+    background-color: var(--achtergrond-kleur);
     padding: 20px;
     z-index: 50;
 
     h1 {
-    font-size: 1.8rem;
+    font-size: 29px;
     margin: 0;
 }
 }
 
 .collectie-main {
-    padding: 25px 20px 150px;
+    padding: 5px 20px 150px;
 
     p {
     color: var(--tekst-kleur);
     text-align: center;
-    margin-bottom: 30px;
+    font-size: 20px;
+    max-width: 280px;
+    margin-inline: auto;
+    margin-bottom: 20px;
+    text-wrap: balance;
 }
 }
 
@@ -250,8 +258,27 @@ section {
 
 .filter {
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
     margin-bottom: 20px;
+}
+
+.filterknop {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--tekst-kleur);
+    color: var(--achtergrond-kleur);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-family: "Cherry Swash", serif;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.filterknop img {
+    width: 20px;
+    height: auto;
 }
 
 /* grid */
@@ -270,33 +297,18 @@ section {
     padding: 10px;
     text-align: center;
 
-img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 12px;
-    display: block; 
-}
-h2 {
-    font-size: 1rem;
-    margin-top: 10px;
-    color: #2e4229;
-}
-
-}
-
-.plant-kaart img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 12px;
-    display: block;
-}
-
-.plant-kaart h2 {
-    font-size: 1rem;
-    margin-top: 10px;
-    color: #2e4229;
+    img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block; 
+    }
+    h2 {
+        font-size: 1rem;
+        margin-top: 10px;
+        color: #2e4229;
+    }
 }
 
 
@@ -362,12 +374,6 @@ h2 {
     }
 }
 
-}
-
-body {
-    padding: 0;
-}
-
 .onderste-navigatie img:not(.bloem-dicht):not(.bloem-open) {
     width: 35px;
     height: 35px;
@@ -425,18 +431,6 @@ body {
     transition: opacity 0.25s ease;
 }
 
-/* bloemen openen bij hover */
-
-.onderste-navigatie a:hover .bloem-dicht,
-.onderste-navigatie a:focus-visible .bloem-dicht {
-    opacity: 0;
-}
-
-.onderste-navigatie a:hover .bloem-open,
-.onderste-navigatie a:focus-visible .bloem-open {
-    opacity: 1;
-}
-
 @media (prefers-color-scheme: dark) {
     .onderste-navigatie img:not(.bloem-dicht):not(.bloem-open) {
         filter: brightness(0) saturate(100%) invert(13%) sepia(12%) saturate(900%) hue-rotate(314deg);
@@ -463,6 +457,9 @@ body {
 @media (prefers-color-scheme: dark) {
     .kaart-frame {
         content: url("../assets/kaartframedark.svg");
+    }
+     .filterknop img {
+        content: url("../assets/filter-donker.svg");
     }
 
 }
