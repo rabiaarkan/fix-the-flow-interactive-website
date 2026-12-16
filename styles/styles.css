@@ -277,6 +277,23 @@ section {
     visibility: hidden;
 }
 
+.filterformulier label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.toepassenknop {
+    font-family: "Cherry Swash", serif;
+    font-size: 1rem;
+    background-color: var(--tekst-kleur);
+    color: var(--achtergrond-kleur);
+    border-radius: 25px;
+    padding: 12px;
+    width: 50%;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
 .filtermenu.open {
     transform: translateX(0);
     visibility: visible;
@@ -346,6 +363,9 @@ section {
 /* mobiele weergave op desktop */
 
 @media (min-width: 600px) {
+    .filtermenu {
+    right: calc((100% - 430px) / 2);
+    }
     html {
         background-color: #111513;
     }
