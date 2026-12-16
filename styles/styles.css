@@ -273,6 +273,13 @@ section {
     border-radius: 25px 0 0 25px;
     padding: 25px;
     z-index: 200;
+    transform: translateX(100%);
+    visibility: hidden;
+}
+
+.filtermenu.open {
+    transform: translateX(0);
+    visibility: visible;
 }
 
 .sluitknop {
