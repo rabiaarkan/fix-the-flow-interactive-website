@@ -113,12 +113,10 @@ section {
     left: 0;
     width: 100%;
     height: 100px;
-    background-color: light-dark(#C8B29A, #302525);
-
+    background-color: light-dark(#362d2d, #302525);
     display: flex;
     justify-content: space-around;
     align-items: center;
-
     z-index: 100;
     overflow: visible;
 }
@@ -277,9 +275,22 @@ section {
     visibility: hidden;
 }
 
-.filterformulier label {
-    display: block;
-    margin-bottom: 10px;
+.filterformulier {
+    label {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    fieldset {
+        border: none;
+        padding: 0;
+        margin-bottom: 20px;
+    }
+    input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        accent-color: #5B6D4C;
+    }
 }
 
 .toepassenknop {
