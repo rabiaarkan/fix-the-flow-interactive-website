@@ -44,6 +44,27 @@ main {
     padding: 0 35px 130px;
 }
 
+.titel {
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+.home-pagina header {
+    display: flex;
+    justify-content: center;
+}
+
+.home-pagina h2 {
+    text-align: center;
+}
+
+.introductie {
+    font-size: 1.2rem;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
 h1 {
     font-size: 2.5rem;
     font-weight: normal;
@@ -296,7 +317,7 @@ section {
 .toepassenknop {
     font-family: "Cherry Swash", serif;
     font-size: 1rem;
-    background-color: var(--tekst-kleur);
+    background-color: light-dark(#5B6D4C, #EFE9DD);
     color: var(--achtergrond-kleur);
     border-radius: 25px;
     padding: 12px;
@@ -393,47 +414,6 @@ section {
         max-width: 430px;
         left: 50%;
         transform: translateX(-50%);
-    }
-}
-
-/* desktop weergave homepage */
-
-@media (min-width: 900px) {
-    .home-pagina {
-        max-width: none;
-        margin: 0;
-    }
-    .home-pagina header {
-        margin-left: 90px;
-    }
-    .home-pagina .onderste-navigatie {
-        left: 0;
-        top: 0;
-        width: 90px;
-        height: 100dvh;
-        transform: none;
-        flex-direction: column;
-        justify-content: center;   
-    }
-    .home-pagina .onderste-navigatie a {
-    width: 100%;
-    }
-    .home-pagina main {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 40px;
-        margin-left: 90px;
-        padding: 0 60px 40px;  
-    }
-    .home-pagina .grote-titel {
-    grid-column: 1 / 3;
-    }
-    .home-pagina .nieuws-foto {
-        aspect-ratio: 2 / 1;
-        object-fit: cover;
-    }
-    .home-pagina .nieuws-frame {
-        margin-top: 70px;
     }
 }
 
