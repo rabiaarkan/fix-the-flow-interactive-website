@@ -290,6 +290,7 @@ section {
     border-radius: 25px;
     padding: 12px;
     width: 50%;
+    border: none;
     margin-top: 20px;
     cursor: pointer;
 }
@@ -340,7 +341,7 @@ section {
 /* kaartjes */
 
 .plant-kaart {
-    background-color: #9bb9a3;
+    background-color: #5B6D4C;
     border-radius: 18px;
     padding: 10px;
     text-align: center;
@@ -355,7 +356,7 @@ section {
     h2 {
         font-size: 1rem;
         margin-top: 10px;
-        color: #2e4229;
+        color: #EFE9DC;
     }
 }
 
@@ -499,9 +500,13 @@ section {
         content: url("../assets/kaartframe.svg");
     }
 
+    .filterknop {
+    background-color: #5B6D4C;
+    }
+
     .gras {
     content: url("../assets/graslight.svg");
-}
+    }
 
 }
 
