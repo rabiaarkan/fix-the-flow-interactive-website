@@ -262,6 +262,30 @@ section {
     margin-bottom: 20px;
 }
 
+.filtermenu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 80%;
+    max-width: 340px;
+    height: 100dvh;
+    background-color: var(--achtergrond-kleur);
+    border-radius: 25px 0 0 25px;
+    padding: 25px;
+    z-index: 200;
+}
+
+.sluitknop {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: var(--tekst-kleur);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
 .filterknop {
     display: flex;
     align-items: center;
